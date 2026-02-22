@@ -1,0 +1,44 @@
+@import url(https://fonts.googleapis.com/css?family=Hind+Siliguri:300,regular,500,600,700);
+
+/* পুরো page center */
+body {
+  margin: 0; /* default gap remove */
+  height: 100vh; /* full height */
+  display: flex; /* flexbox */
+  justify-content: center; /* horizontal center */
+  align-items: center; /* vertical center */
+  background: linear-gradient(135deg, #dfe9f3, #ffffff); /* soft bg */
+  font-family: 'Hind Siliguri', sans-serif; /* clean font */
+}
+
+/* main card */
+.card {
+  background: white; /* box color */
+  padding: 40px; /* ভিতরে gap */
+  width: 420px; /* box width */
+  text-align: center; /* center text */
+  border-radius: 20px; /* গোল কোণা */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* shadow */
+}
+
+/* textarea design */
+textarea {
+  width: 100%; /* full width */
+  height: 120px; /* height */
+  padding: 10px; /* ভিতরে gap */
+  border-radius: 10px; /* গোল কোণা */
+  border: 1px solid #ccc; /* border */
+  resize: none; /* size change বন্ধ */
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+/* result section */
+.result {
+  margin-top: 20px;
+}
+
+.result p {
+  margin: 5px 0;
+  font-weight: bold;
+}
